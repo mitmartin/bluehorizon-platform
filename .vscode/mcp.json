@@ -1,0 +1,24 @@
+{
+  "servers": {
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp"
+    },
+    "workiq-m365-placeholder": {
+      "type": "http",
+      "url": "https://mcp.contoso.example/workiq",
+      "headers": {
+        "Authorization": "Bearer ${input:workiq-token}"
+      },
+      "disabled": true
+    }
+  },
+  "inputs": [
+    {
+      "id": "workiq-token",
+      "type": "promptString",
+      "description": "Placeholder for a future WorkIQ / M365 MCP token. Use enterprise secret management in real deployments.",
+      "password": true
+    }
+  ]
+}

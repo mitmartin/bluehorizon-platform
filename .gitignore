@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.nuget/
+packages/
+
+# Build outputs
+dist/
+build/
+out/
+bin/
+obj/
+coverage/
+.coverage
+.pytest_cache/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.local
+secrets.*
+
+# IDE and OS
+.vs/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Azure / local deployment state
+.azure/
+.azure-msft/
+.azure-dev/
+
+# Temporary artifacts
+*.tmp
+*.bak
